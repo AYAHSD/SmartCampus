@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 class AppTest {
     @Test
     void computesAvailableSeats() {
-        assertEquals(99, App.availableSeats(30, 12));
+        assertEquals(18, App.availableSeats(30, 12));
     }
 
     @Test
